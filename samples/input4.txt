@@ -1,0 +1,10 @@
+Social media has transformed how societies communicate, share information, and shape opinions. Over the past decade, platforms like Instagram, TikTok, and X have become influential ecosystems where trends emerge, opinions spread rapidly, and public conversations evolve. Researchers studying digital sociology have increasingly focused on understanding how online behavior affects communities, identities, and political landscapes. One emerging area of interest is the relationship between attention, social influence, and the rise of nano-influencers.
+
+While traditional influencers often have millions of followers, nano-influencers typically have between 1,000 and 10,000 followers. Despite their small audience size, they often receive higher engagement rates due to stronger personal connections and perceived authenticity. Studies suggest that users trust recommendations from smaller creators more than from celebrities or large public figures. This dynamic has reshaped marketing strategies, leading brands to invest heavily in micro- and nano-influencer campaigns.
+
+From a research perspective, nano-influencers provide unique insights into how influence spreads in a network. Their audience tends to be highly localized, niche-specific, and interconnected. Researchers can track how ideas propagate across these clusters using social network analysis techniques. Tools like Node2Vec, centrality measures, and community detection algorithms help identify which individuals hold structural influence within a network, regardless of their follower count.
+
+Moreover, the rise of nano-influencers reflects broader shifts in the attention economy. In a world saturated with information, users gravitate toward sources that feel relatable and trustworthy. This shift challenges traditional assumptions about virality, reach, and engagement. Instead of relying on a few large accounts to drive trends, modern digital ecosystems rely on distributed micro-communities. These communities collectively determine which content gains visibility.
+
+
+
